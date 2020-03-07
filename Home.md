@@ -16,7 +16,7 @@ See this page for more information on currently decoded file formats.
 
 [[Texture Upscaling Pipeline tools|https://github.com/RainbowRedux/TextureUpscalingPipeline]]
 
-[[Wiki|https://github.com/RainbowRedux/RainbowSixFileConverters/wiki]]
+[[Wiki|https://github.com/RainbowRedux/RainbowWiki/wiki]]
 
 # Other Resources
 
