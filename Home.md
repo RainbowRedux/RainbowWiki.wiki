@@ -16,6 +16,8 @@ See this page for more information on currently decoded file formats.
 
 [[Texture Upscaling Pipeline tools|https://github.com/RainbowRedux/TextureUpscalingPipeline]]
 
+[[Rainbow Redux Unreal project|https://github.com/RainbowRedux/RainbowRedux]]
+
 [[Wiki|https://github.com/RainbowRedux/RainbowWiki/wiki]]
 
 # Other Resources
