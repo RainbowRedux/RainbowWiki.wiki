@@ -10,7 +10,7 @@ See this page for more information on currently decoded file formats.
 
 # Project Links
 
-[[File Format documentation|https://github.com/AlexKimov/RSE-file-formats]]
+[[File Format documentation|https://github.com/RainbowRedux/RSEFileFormatTemplates]]
 
 [[Python Libraries for importing to various engines/tools|https://github.com/RainbowRedux/RainbowSixFileConverters]]
 
