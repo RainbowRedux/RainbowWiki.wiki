@@ -25,7 +25,9 @@ Some partial work by rgpayne to decode animation files is at https://github.com/
 # Community & Pages
 
 [[Rainbow Redux Discord|https://discord.gg/YygR4S8]]
+
 [[Rainbow Redux on ModDB|]] (coming soon)
+
 [[Rainbow Redux on itch.io|]] (coming soon)
 
 
